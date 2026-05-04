@@ -139,7 +139,3 @@ DatabricksVolumesBackend(
 | `databricks-sdk` | 0.56+ |
 | Python | 3.10, 3.12 |
 | Databricks Runtime | Serverless |
-
-## License
-
-Apache-2.0
